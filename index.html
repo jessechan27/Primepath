@@ -49,7 +49,8 @@ nav a:hover{background:var(--line)}
 <style>
 .hero{background:var(--mb);color:var(--onmb);padding-top:clamp(40px,6vw,88px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(34px,4.3vw,56px);font-weight:300}
+.hero .wrap>div:first-child{container-type:inline-size}
+.hero h1{font-size:clamp(28px,4.3vw,56px);font-size:min(56px,8.5cqi);font-weight:300;white-space:nowrap}
 .hero .sub{margin-top:18px;font-size:clamp(16px,1.5vw,19px);max-width:34ch;opacity:.92}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:40px}
 .kpis div{border-top:1px solid color-mix(in srgb,var(--onmb) 35%,transparent);padding-top:12px}
