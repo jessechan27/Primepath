@@ -21,24 +21,22 @@
 - B 類特別股每股 10 票，詹世萱持有約 82.5% 表決權
 - 登記規費 1,000 元
 
+## 線上瀏覽
+
+https://jessechan27.github.io/Primepath/
+
 ## 使用方式
 
-用瀏覽器直接開啟 `巨原醫生技設立報告.html`，不需安裝或建置。
+用瀏覽器直接開啟 `index.html`，不需安裝或建置。
 
 - 字型由 Google Fonts 載入，離線時改用系統字型
 - 淺色／深色模式跟隨系統設定
 - 支援手機版面
 - 系統開啟「減少動態效果」時，動畫會關閉
 
-### 以 GitHub Pages 發布
+### 發布方式
 
-到 repo 的 **Settings → Pages**，Source 選 `main` 分支的根目錄，網址為：
-
-```
-https://jessechan27.github.io/Primepath/巨原醫生技設立報告.html
-```
-
-想要更短的網址，可以把檔案改名為 `index.html`。
+網頁由 GitHub Pages 從 `main` 分支的根目錄發布。推送到 `main` 後約一分鐘，網頁就會更新。
 
 ## 技術
 
@@ -48,8 +46,8 @@ https://jessechan27.github.io/Primepath/巨原醫生技設立報告.html
 
 ```
 .
-├── 巨原醫生技設立報告.html   報告頁面
-└── README.md                 本說明
+├── index.html   報告頁面
+└── README.md    本說明
 ```
 
 ## 聲明
